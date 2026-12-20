@@ -1,0 +1,17 @@
+# Configuration Netlify — Ndako (application React + Vite, routage côté client)
+# Netlify lit ce fichier automatiquement lorsque le site est connecté à un dépôt Git.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 requiert Node 20.19+ ou 22.12+ ; on fixe une version LTS reproductible.
+  NODE_VERSION = "22"
+
+# Application monopage (SPA) : toute URL inconnue (ex. /privacy, /properties/prop_001,
+# /admin) est servie par index.html, puis React Router prend le relais côté navigateur.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

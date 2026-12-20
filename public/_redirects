@@ -1,0 +1,3 @@
+# Fallback SPA pour Netlify (aussi utilisé par Netlify Drop d'un dossier dist/).
+# Toute route côté client (/properties, /privacy, /cookies, /admin…) est servie par index.html.
+/*    /index.html   200
